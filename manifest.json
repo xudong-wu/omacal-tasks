@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "xudong.omacal-tasks",
+  "name": "OmaCal Tasks",
+  "version": "1.0.0",
+  "author": "xudong-wu",
+  "description": "Manage CalDAV, iCloud, and local tasks from the Omarchy bar via OmaCal.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "PanelEntry.qml"
+  },
+  "barWidget": {
+    "displayName": "OmaCal Tasks",
+    "description": "View, filter, add, and complete OmaCal CalDAV tasks from the status bar.",
+    "category": "Productivity",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}
